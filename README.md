@@ -2,16 +2,12 @@
 A Script that will turn a normal file into a wav file and the other way around
 
 How to use it:
-A. Turn a normal file into a wav file
- 1. Set your Source file and Output file by setting it to a variable in the main.py script
- 2. Run the script
- 3. Wait until the script finished
- 4. Finished
-
-B. Turn your wav file back into a normal file
- 1. Configure the wav input file by setting "WAVFile" in "decode.py" script
- 2. Run the script
- 3. It will output the raw normal file into the terminal
- 4. Finished
-
+ 1. Run FinalMain.py
+ 2. Select mode
+ 3. Input your source file
+ 4. Enter WAV File Destination (Including the filetype, Example: Output//Sound.wav)
+ 5. Wait until it's finished, May take a long time for large file
+ 6. Now the WAV File have been created
+ 7. Input where you want to decoded file to save (Including the filetype, Example: Output//Decoded Photo.jpg)
+ 8. Finished
 
